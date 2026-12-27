@@ -1,3 +1,4 @@
 node_modules
 .eslintrc.cjs
 dist
+.DS_Store
